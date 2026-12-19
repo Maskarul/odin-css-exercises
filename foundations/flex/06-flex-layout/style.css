@@ -5,6 +5,53 @@ body {
   margin: 0;
   overflow: hidden;
   font-family: Roboto, sans-serif;
+
+  /* Addition */
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+/* Addition */
+.header,.footer {
+  display: flex;
+  justify-content: space-between;
+  opacity: 0.6;
+}
+
+/* Addition */
+.footer {
+  background: #eee;
+}
+
+/* Addition */
+.left-links, .right-links {
+  display: flex;
+  gap: 10px;
+  margin: 10px;
+  padding: 2px;
+}
+
+/* Addition */
+.content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Addition */
+.input {
+  padding: 15px;
+}
+
+/* Addition */
+a,ul {
+  text-decoration: none;
+  list-style: none;
+  color: inherit;
+  margin: 0;
+  padding: 0;
 }
 
 img {
@@ -16,6 +63,8 @@ button {
   border: none;
   border-radius: 8px;
   background: #eee;
+  padding: 5px;
+  margin: 2px;
 }
 
 input {
@@ -24,3 +73,7 @@ input {
   padding: 8px 24px;
   width: 400px;
 }
+
+
+
+

@@ -2,28 +2,86 @@ body {
   font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
   margin: 0;
   min-height: 100vh;
+
+  /* Addition */
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh; /* Ensures the container spans the full viewport height */
 }
 
 .header {
   height: 72px;
   background: darkmagenta;
   color: white;
+
+  /* Addition */
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+
+  flex-shrink: 0; /* Prevents the header and footer from squishing if content overflows */
+  padding-left: 10px;
+  font-size: 30px;
+  font-weight: 950;
+}
+
+/* Addition */
+.content {
+  display: flex;
+  flex: 1; /* Expands the middle item to absorb all remaining vertical space */
 }
 
 .footer {
   height: 72px;
   background: #eee;
   color: darkmagenta;
+
+  /* Addition */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  flex-shrink: 0; /* Prevents the header and footer from squishing if content overflows */
 }
 
 .sidebar {
   width: 300px;
   background: royalblue;
   box-sizing: border-box;
+
+  /* Addition */
+  flex-shrink: 0;
+  font-size: 20px;
+  margin: 0;
+  padding-left: 10px;
+  padding-top: 5px;
 }
+
+ul, li, a {
+  margin: 12px;
+  margin-left: 0;
+  padding-left: 0;
+}
+
+.card-content {
+  /* Addition */
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* Creates 3 equal-width columns */
+  gap: 20px; /* Adds uniform spacing between rows and columns */
+  padding: 40px 200px 40px 40px;
+}
+
 
 .card {
   border: 1px solid #eee;
   box-shadow: 2px 4px 16px rgba(0,0,0,.06);
   border-radius: 4px;
+  padding: 15px;
+  
+}
+
+a,ul {
+  text-decoration: none;
+  list-style: none;
+  color: white;
 }
